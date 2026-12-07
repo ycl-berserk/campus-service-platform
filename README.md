@@ -47,6 +47,7 @@ flowchart LR
 ```bash
 cd demo
 ./mvnw spring-boot:run
+# Windows: mvnw.cmd spring-boot:run
 # http://127.0.0.1:18080
 ```
 
@@ -105,6 +106,7 @@ docker-compose.postgres.yml
 
 ```bash
 cd demo && ./mvnw test
+# Windows: cd demo; mvnw.cmd test
 cd web-counselor && npm run build
 ```
 
