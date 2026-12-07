@@ -126,6 +126,10 @@ cd web-counselor && npm run build
 
 学院学生综合服务与党团管理平台，采用“学生小程序 + 辅导员/管理员网页端 + 统一后端 API”的三端架构。后端基于 Spring Boot 3.2.5 + Sa-Token + Flyway，支持 H2 / PostgreSQL / Kingbase 三种数据库；知识库使用 Lucene 全文索引，PDFBox/POI 解析，OCR 与 ONNX 本地语义检索均可选、可降级。项目重点是角色边界、审批闭环、多数据库兼容和本地化知识库，而不是堆页面。
 
+## Contributing
+
+Issues and pull requests are welcome. For larger changes, open an issue first so we can discuss the design and the migration/compatibility plan.
+
 ## License
 
 GPL-3.0. See [LICENSE](LICENSE).
